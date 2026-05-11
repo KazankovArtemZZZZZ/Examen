@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "obmen_znach/1.0.0": {
+        "runtime": {
+          "obmen_znach.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "obmen_znach/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

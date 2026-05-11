@@ -1,0 +1,14 @@
+C:\Progect\obmen_znach\bin\Debug\net10.0\obmen_znach.exe
+C:\Progect\obmen_znach\bin\Debug\net10.0\obmen_znach.deps.json
+C:\Progect\obmen_znach\bin\Debug\net10.0\obmen_znach.runtimeconfig.json
+C:\Progect\obmen_znach\bin\Debug\net10.0\obmen_znach.dll
+C:\Progect\obmen_znach\bin\Debug\net10.0\obmen_znach.pdb
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.AssemblyInfoInputs.cache
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.AssemblyInfo.cs
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.csproj.CoreCompileInputs.cache
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.dll
+C:\Progect\obmen_znach\obj\Debug\net10.0\refint\obmen_znach.dll
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.pdb
+C:\Progect\obmen_znach\obj\Debug\net10.0\obmen_znach.genruntimeconfig.cache
+C:\Progect\obmen_znach\obj\Debug\net10.0\ref\obmen_znach.dll
